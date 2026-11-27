@@ -1,0 +1,17 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.4.0",
+  "FriendlyName": "RaioForge Construction Sandbox",
+  "Description": "Modular C++ & Rust drywall, metal stud framing, and laser-level tool simulation for UE 5.7.",
+  "Category": "Gameplay",
+  "CreatedBy": "Shane Bennett (Raioix)",
+  "CreatedByURL": "https://raioix.com",
+  "Modules": [
+    {
+      "Name": "RaioForge",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
